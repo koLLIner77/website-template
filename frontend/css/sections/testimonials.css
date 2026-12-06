@@ -1,0 +1,11 @@
+.quotes { display: grid; gap: var(--space-4); }
+.quote { width: min(82vw, 340px); padding: var(--space-5); border-radius: var(--radius-md); display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-6); }
+.quote { quotes: "“" "”"; }
+:lang(ru) .quote { quotes: "«" "»"; }
+.quote blockquote { font-size: var(--fs-sm); color: var(--text-muted); }
+.quote blockquote::before { content: open-quote; }
+.quote blockquote::after { content: close-quote; }
+.quote__who { display: flex; align-items: center; gap: .75rem; font-size: var(--fs-xs); }
+.quote__who img { width: 40px; height: 40px; aspect-ratio: 1; border-radius: 50%; object-fit: cover; }
+.quote__who strong { display: block; font-size: var(--fs-sm); font-weight: var(--fw-medium); }
+.quote__who span { color: var(--text-dim); }

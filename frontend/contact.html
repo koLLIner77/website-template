@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="uz" class="no-js">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title></title>
+    <meta name="description" content="">
+    <meta name="theme-color" content="#04070f">
+    <meta name="color-scheme" content="dark">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <meta property="og:title" content="">
+    <meta property="og:description" content="">
+    <meta property="og:locale" content="">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="">
+    <meta name="twitter:description" content="">
+    <script>document.documentElement.className = 'js'</script>
+    <link rel="preload" href="assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/sections/nav.css">
+    <link rel="stylesheet" href="css/sections/footer.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    <script type="module" src="js/main.js"></script>
+</head>
+
+<body data-page="contact" data-meta="contact">
+    <main id="main" class="page">
+        <div class="container">
+            <div class="page__split">
+                <div>
+                    <h1 class="h2"><span data-i18n="contact.a"></span> <span class="muted" data-i18n="contact.b"></span>
+                    </h1>
+                    <div class="page__aside" style="margin-top:var(--space-5)">
+                        <p data-i18n="contact.intro"></p>
+                        <div class="page__cta"><a class="btn btn--light" href="https://t.me/your_username"
+                                target="_blank" rel="noopener noreferrer" data-placeholder><span class="btn__roll"><span
+                                        class="btn__t" data-i18n="contact.tg"></span><span class="btn__t btn__t--b"
+                                        aria-hidden="true" data-i18n="contact.tg"></span></span></a><a
+                                class="btn btn--ghost" href="https://cal.com/your-name" target="_blank"
+                                rel="noopener noreferrer" data-placeholder><span class="btn__roll"><span class="btn__t"
+                                        data-i18n="contact.call"></span><span class="btn__t btn__t--b"
+                                        aria-hidden="true" data-i18n="contact.call"></span></span></a></div>
+                        <h2 class="h4" style="margin-top:var(--space-5)" data-i18n="contact.direct"></h2>
+                        <dl class="details">
+                            <div>
+                                <dt data-i18n="contact.emailLabel"></dt>
+                                <dd><a href="mailto:hello@example.com" data-i18n="contact.emailValue"></a></dd>
+                            </div>
+                            <div>
+                                <dt data-i18n="contact.phoneLabel"></dt>
+                                <dd><a href="tel:+998000000000" data-i18n="contact.phoneValue"></a></dd>
+                            </div>
+                        </dl>
+                    </div>
+                </div>
+                <div>
+                    <form class="form" data-form="contact" novalidate><label class="field"><span
+                                data-i18n="form.name"></span><input name="name" autocomplete="name"
+                                maxlength="100"></label>
+                        <p class="text-sm text-muted" data-i18n="contact.hint"></p><label class="field"><span
+                                data-i18n="form.email"></span><input type="email" name="email" autocomplete="email"
+                                maxlength="254"></label><label class="field"><span
+                                data-i18n="form.telegram"></span><input name="telegram" autocomplete="off"
+                                maxlength="33"></label><label class="field"><span data-i18n="form.type"></span><select
+                                name="project_type">
+                                <option value="" data-i18n="form.choose"></option>
+                                <option value="website" data-i18n="type.website"></option>
+                                <option value="web_app" data-i18n="type.web_app"></option>
+                                <option value="bot" data-i18n="type.bot"></option>
+                                <option value="automation" data-i18n="type.automation"></option>
+                                <option value="other" data-i18n="type.other"></option>
+                            </select></label><label class="field"><span data-i18n="form.budget"></span><select
+                                name="budget">
+                                <option value="" data-i18n="form.choose"></option>
+                                <option value="under_500" data-i18n="budget.under_500"></option>
+                                <option value="500_1500" data-i18n="budget.500_1500"></option>
+                                <option value="1500_5000" data-i18n="budget.1500_5000"></option>
+                                <option value="over_5000" data-i18n="budget.over_5000"></option>
+                                <option value="not_sure" data-i18n="budget.not_sure"></option>
+                            </select></label><label class="field"><span data-i18n="form.message"></span><textarea
+                                name="message" maxlength="5000"></textarea></label>
+                        <div class="hp" aria-hidden="true"><label><span data-i18n="form.hp"></span><input name="website"
+                                    tabindex="-1" autocomplete="off"></label></div>
+                        <button class="btn btn--light btn--lg" type="submit"><span class="btn__roll"><span
+                                    class="btn__t" data-i18n="form.send"></span><span class="btn__t btn__t--b"
+                                    aria-hidden="true" data-i18n="form.send"></span></span></button>
+                        <p class="text-sm form-status" role="status" aria-live="polite" data-form-status></p>
+                    </form>
+                    <div class="form-success card" data-success tabindex="-1" role="status" hidden>
+                        <h2 class="h3" data-i18n="contact.success.title"></h2>
+                        <p class="text-muted" data-i18n="contact.success.text"></p><button class="btn btn--ghost"
+                            type="button" data-again><span class="btn__roll"><span class="btn__t"
+                                    data-i18n="contact.success.again"></span><span class="btn__t btn__t--b"
+                                    aria-hidden="true" data-i18n="contact.success.again"></span></span></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <div data-footer></div>
+</body>
+
+</html>

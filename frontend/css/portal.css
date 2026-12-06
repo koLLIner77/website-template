@@ -1,0 +1,24 @@
+/* client portal: auth card + dashboard shell */
+.auth { max-width: 480px; margin-top: var(--space-6); padding: var(--space-5); }
+.tabs { display: flex; gap: .25rem; padding: .25rem; border: 1px solid var(--border); border-radius: var(--radius-pill); width: fit-content; }
+.tab { min-height: 44px; padding: 0 1.25rem; border-radius: var(--radius-pill); color: var(--text-muted); font-size: var(--fs-sm); font-weight: var(--fw-medium); transition: background var(--dur-fast), color var(--dur-fast); }
+.tab[aria-selected="true"] { background: #fff; color: #05070d; }
+.auth .form { margin-top: var(--space-5); }
+[hidden] { display: none !important; }
+.dash__head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-4); margin-bottom: var(--space-3); }
+.dash__grid { display: grid; gap: var(--space-6); margin-top: var(--space-6); }
+.dash__col h2 { margin-bottom: var(--space-4); }
+.dash__projects { display: grid; gap: var(--space-4); }
+.pcard { padding: var(--space-5); display: grid; gap: var(--space-4); }
+.pcard__top { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); }
+.progress { height: 6px; border-radius: var(--radius-pill); background: rgba(255, 255, 255, .08); overflow: hidden; }
+.progress span { display: block; height: 100%; border-radius: inherit; background: var(--accent); }
+.badge--done { color: #8fd9a8; border-color: rgba(143, 217, 168, .35); }
+.badge--review { color: var(--accent); border-color: rgba(233, 164, 104, .4); }
+.flist, .mlist { padding: var(--space-2) var(--space-5); }
+.frow { display: grid; gap: .15rem; padding: var(--space-4) 0; }
+.frow + .frow, .msg + .msg { border-top: 1px solid var(--border); }
+.frow__name { font-size: var(--fs-sm); font-weight: var(--fw-medium); overflow-wrap: anywhere; }
+.msg { display: grid; gap: .35rem; padding: var(--space-4) 0; }
+.msg__who { display: flex; justify-content: space-between; gap: var(--space-3); align-items: baseline; }
+@media (min-width: 900px) { .dash__grid { grid-template-columns: 1.4fr 1fr; align-items: start; } .dash__col--wide { grid-row: span 2; } }

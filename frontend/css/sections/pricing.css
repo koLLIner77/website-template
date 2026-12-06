@@ -1,0 +1,20 @@
+.billing { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .25rem; padding: .25rem; margin-top: var(--space-5); border: 1px solid var(--border); border-radius: var(--radius-pill); font-size: var(--fs-sm); }
+.billing button { min-height: 44px; padding: 0 1rem; border-radius: var(--radius-pill); color: var(--text-muted); transition: background var(--dur-fast), color var(--dur-fast); }
+.billing button[aria-pressed="true"] { background: #fff; color: #05070d; }
+.billing small { margin: 0 .25rem 0 .5rem; padding: .25rem .625rem; border-radius: var(--radius-pill); background: rgba(233, 164, 104, .14); color: var(--accent); font-size: var(--fs-xs); font-weight: var(--fw-medium); white-space: nowrap; }
+.plans { display: grid; gap: var(--space-4); margin: var(--space-7) auto 0; max-width: 560px; }
+.plan { padding: var(--space-5); border-radius: var(--radius-lg); display: flex; flex-direction: column; gap: var(--space-5); }
+.plan--featured { border-color: var(--border-strong); background: linear-gradient(180deg, rgba(255, 255, 255, .08), rgba(255, 255, 255, .02)); }
+.plan__head { display: flex; justify-content: space-between; align-items: center; }
+.plan__badge { padding: .2rem .6rem; border-radius: var(--radius-pill); border: 1px solid var(--border-strong); font-size: var(--fs-xs); letter-spacing: .06em; text-transform: uppercase; color: var(--text); background: rgba(255, 255, 255, .06); }
+.plan__price { display: flex; align-items: baseline; gap: .375rem; }
+.plan__price strong { font-size: var(--fs-stat); line-height: 1; letter-spacing: var(--ls-display); font-weight: var(--fw-medium); font-variant-numeric: tabular-nums; }
+.plan__price span { font-size: var(--fs-xs); color: var(--text-dim); }
+.plan__desc { font-size: var(--fs-sm); color: var(--text-muted); min-height: 3em; }
+.plan__list { display: grid; gap: var(--space-3); padding-top: var(--space-5); border-top: 1px solid var(--border); font-size: var(--fs-sm); color: var(--text-muted); }
+.plan__list li { display: flex; gap: .625rem; align-items: center; }
+.plan__list svg { width: 14px; height: 14px; flex: none; color: var(--text); }
+.trusted { margin-top: var(--space-8); text-align: center; font-size: var(--fs-xs); color: var(--text-dim); }
+.trusted .marquee { margin-top: var(--space-5); --marquee-gap: 4rem; }
+.trusted__logo { font-size: var(--fs-h4); font-weight: var(--fw-semibold); color: var(--text-dim); letter-spacing: -.02em; }
+@media (min-width: 860px) { .plans { grid-template-columns: repeat(3, 1fr); max-width: none; } }

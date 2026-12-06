@@ -1,0 +1,36 @@
+.cta {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border);
+    min-height: 26rem;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    padding: var(--space-8) var(--space-5);
+}
+
+.cta>img {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cta::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(180deg, rgba(4, 7, 15, .45), transparent 55%);
+}
+
+.cta p {
+    margin: var(--space-4) auto var(--space-5);
+    max-width: 36ch;
+    font-size: var(--fs-sm);
+    color: var(--text-muted);
+}

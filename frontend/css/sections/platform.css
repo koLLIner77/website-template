@@ -1,0 +1,15 @@
+/* Scroll-driven stacked rows (GSAP ScrollTrigger scales earlier rows back) */
+.platform__stack { display: grid; gap: var(--space-6); }
+.feature { display: grid; gap: var(--space-5); padding: var(--space-3); border-radius: var(--radius-lg); background: linear-gradient(180deg, #0b1226, #070c19); border: 1px solid var(--border); transform-origin: 50% 0; will-change: transform, opacity; }
+.feature .media { aspect-ratio: 1 / .85; }
+.feature__body { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: var(--space-4); padding: var(--space-3); }
+.feature__body p { color: var(--text-muted); font-size: var(--fs-sm); max-width: 34ch; }
+.feature__stat { position: absolute; inset: auto 1rem 1rem 1rem; }
+.feature__stat strong { display: block; font-size: var(--fs-h3); letter-spacing: var(--ls-heading); font-weight: var(--fw-medium); }
+@media (min-width: 900px) {
+  .platform__stack { gap: 0; }
+  .feature { position: sticky; top: 14vh; grid-template-columns: 1fr 1fr; align-items: stretch; min-height: 28rem; margin-bottom: 12vh; padding: var(--space-4); gap: var(--space-7); }
+  .feature .media { aspect-ratio: auto; min-height: 100%; }
+  .feature__body { padding-right: var(--space-7); }
+}
+@media (min-width: 900px) { .feature:last-child { margin-bottom: 0; } }

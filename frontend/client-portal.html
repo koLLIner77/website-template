@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="uz" class="no-js">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title></title>
+    <meta name="description" content="">
+    <meta name="theme-color" content="#04070f">
+    <meta name="color-scheme" content="dark">
+    <meta name="robots" content="noindex">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <meta property="og:title" content="">
+    <meta property="og:description" content="">
+    <meta property="og:locale" content="">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="">
+    <meta name="twitter:description" content="">
+    <script>document.documentElement.className = 'js'</script>
+    <link rel="preload" href="assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/sections/nav.css">
+    <link rel="stylesheet" href="css/sections/footer.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/portal.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    <script type="module" src="js/main.js"></script>
+</head>
+
+<body data-page="portal" data-meta="portal">
+
+    <main id="main" class="page" data-portal>
+        <div class="container">
+            <div data-portal-head class="page__narrow">
+                <h1 class="h2"><span data-i18n="portal.a"></span> <span class="muted" data-i18n="portal.b"></span></h1>
+            </div>
+            <div class="auth card" data-portal-auth>
+                <div class="tabs" role="tablist" data-i18n-attr="aria-label:portal.tabs"><button class="tab"
+                        type="button" role="tab" id="tab-login" aria-controls="panel-login" aria-selected="true"
+                        data-tab="login" data-i18n="portal.tab.login"></button><button class="tab" type="button"
+                        role="tab" id="tab-register" aria-controls="panel-register" aria-selected="false" tabindex="-1"
+                        data-tab="register" data-i18n="portal.tab.register"></button></div>
+                <div role="tabpanel" id="panel-login" aria-labelledby="tab-login">
+                    <form class="form" data-form="login" novalidate><label class="field"><span
+                                data-i18n="form.email"></span><input type="email" name="email"
+                                autocomplete="email"></label><label class="field"><span
+                                data-i18n="form.password"></span><input type="password" name="password"
+                                autocomplete="current-password"></label><button class="btn btn--light btn--lg"
+                            type="submit"><span class="btn__roll"><span class="btn__t"
+                                    data-i18n="nav.signin"></span><span class="btn__t btn__t--b" aria-hidden="true"
+                                    data-i18n="nav.signin"></span></span></button>
+                        <p class="text-sm form-status" role="status" aria-live="polite" data-form-status></p>
+                    </form>
+                </div>
+                <div role="tabpanel" id="panel-register" aria-labelledby="tab-register" hidden>
+                    <form class="form" data-form="register" novalidate><label class="field"><span
+                                data-i18n="form.name"></span><input name="name" autocomplete="name"
+                                maxlength="100"></label><label class="field"><span data-i18n="form.email"></span><input
+                                type="email" name="email" autocomplete="email"></label><label class="field"><span
+                                data-i18n="form.password"></span><input type="password" name="password"
+                                autocomplete="new-password" maxlength="128" aria-describedby="reg-pw-hint"></label>
+                        <p class="text-sm text-muted" id="reg-pw-hint" data-i18n="form.passwordHint"></p><button
+                            class="btn btn--light btn--lg" type="submit"><span class="btn__roll"><span class="btn__t"
+                                    data-i18n="portal.signup"></span><span class="btn__t btn__t--b" aria-hidden="true"
+                                    data-i18n="portal.signup"></span></span></button>
+                        <p class="text-sm form-status" role="status" aria-live="polite" data-form-status></p>
+                    </form>
+                </div>
+            </div>
+            <div data-portal-dash hidden>
+                <div class="dash__head">
+                    <h1 class="h2" data-dash-hello></h1><button class="btn btn--ghost" type="button" data-logout><span
+                            class="btn__roll"><span class="btn__t" data-i18n="portal.logout"></span><span
+                                class="btn__t btn__t--b" aria-hidden="true"
+                                data-i18n="portal.logout"></span></span></button>
+                </div>
+                <p class="text-sm text-muted" data-i18n="portal.demo"></p>
+                <p class="text-sm text-muted" role="status" aria-live="polite" data-dash-status></p>
+                <div class="dash__grid">
+                    <section class="dash__col dash__col--wide" aria-labelledby="dp">
+                        <h2 class="h4" id="dp" data-i18n="portal.projects"></h2>
+                        <div class="dash__projects" data-dash-projects></div>
+                    </section>
+                    <section class="dash__col" aria-labelledby="df">
+                        <h2 class="h4" id="df" data-i18n="portal.files"></h2>
+                        <ul class="flist card" data-dash-files></ul>
+                    </section>
+                    <section class="dash__col" aria-labelledby="dm">
+                        <h2 class="h4" id="dm" data-i18n="portal.messages"></h2>
+                        <ul class="mlist card" data-dash-messages></ul>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </main>
+    <div data-footer></div>
+
+</body>
+
+</html>
